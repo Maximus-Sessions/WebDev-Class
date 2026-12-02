@@ -1,0 +1,12 @@
+
+var itemName = prompt("What item are you buying?");
+
+var itemPrice = Number(prompt("How much does the item cost?"));
+
+var quantity = Number(prompt("How many items do you want?"));
+
+var totalCost = itemPrice * quantity;
+
+console.log("Total cost: " + itemPrice + " x " + quantity + " = $" + totalCost);
+
+alert("Thank you for shopping! You are buying " + quantity + " " + itemName + "(s). Your final total cost is $" + totalCost + ".");
